@@ -1,0 +1,56 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color-scheme: dark;
+
+  --nx-bg: #080c17;
+  --nx-sidebar: #0b1120;
+  --nx-surface: #101a2b;
+  --nx-surface-hover: #16243a;
+  --nx-border: #24334b;
+
+  --nx-text: #edf3fc;
+  --nx-muted: #8c9bb2;
+  --nx-accent: #51d5f2;
+  --nx-violet: #9a85ff;
+  --nx-green: #45d6a2;
+  --nx-orange: #ffb76f;
+  --nx-red: #ff7f8b;
+
+  --nx-radius: 14px;
+  --nx-shadow: 0 15px 45px #00000030;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 70% -20%, #15304a 0%, transparent 42%),
+    var(--nx-bg);
+  color: var(--nx-text);
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: #286a85;
+  color: white;
+}

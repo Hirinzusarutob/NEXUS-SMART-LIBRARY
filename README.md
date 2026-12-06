@@ -1,5 +1,9 @@
 # NEXUS Smart Library
 
+## Live Demo
+
+**[Open NEXUS Smart Library](https://nexus-smart-library-1.onrender.com)** — explore the deployed application.
+
 A modern digital library management interface designed to simplify book discovery, catalogue administration, circulation workflows, and QR-based access to book information.
 
 NEXUS combines a React-based library dashboard with a structured book catalogue and an initial backend/IoT project layout. The current frontend includes local browser storage and sample records; backend and ESP32 integration files are present as scaffolding and should be treated as work in progress.
